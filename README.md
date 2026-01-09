@@ -12,5 +12,4 @@
 ## 🛠 Skills
 ![Skills](https://skillicons.dev/icons?i=html,css,js,git,github)
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=SachinKhadka-94&show_icons=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=SachinKhadka-94&show_icons=true&theme=dark)
